@@ -1,0 +1,52 @@
+{
+  "deney": "ana_nafnet_degisken_gaussian_v1",
+  "protokol": 1,
+  "model": "nafnet",
+  "model_sinifi": "NAFNet",
+  "atlama_once": "sinifin_varsayilani",
+  "seed": 42,
+  "batch": 4,
+  "parca": 256,
+  "max_epoch": 40,
+  "optimizer": "Adam",
+  "lr": 0.0003,
+  "patience": 8,
+  "min_delta": 0.0001,
+  "ilk_agirlik": "rastgele",
+  "egitim_sigma": [
+    0.5,
+    3.0
+  ],
+  "dagilim": "uniform",
+  "gurultu": false,
+  "cekirdek": "2*ceil(3*sigma)+1",
+  "kenar": "RGB uint8; tum eserle esdeger BORDER_REFLECT_101",
+  "egitim_parcasi": "ayri SHA256(seed,alan,epoch,dosya) ile konum ve sigma",
+  "dogrulama": "TabloVerisi(validation), epoch=0; uc seviyenin esit agirlikli kayip ortalamasi",
+  "seviyeler": [
+    [
+      "hafif",
+      0.5,
+      5
+    ],
+    [
+      "orta",
+      1.75,
+      13
+    ],
+    [
+      "guclu",
+      3.0,
+      19
+    ]
+  ],
+  "ayri_eski_kontrol": [
+    3.0,
+    9
+  ],
+  "kayip": "0.7*MSE(ham)+0.3*(1-SSIM(clamp))",
+  "split_sha256": {
+    "train": "d114bef746a3c6038cb28d67e8737bf79cf60b2aa1ab0312c88378aab8b992b8",
+    "validation": "984146bc26b8dcc072db27a1fc5152b600426103af7152575a2102c9bf1706c7"
+  }
+}

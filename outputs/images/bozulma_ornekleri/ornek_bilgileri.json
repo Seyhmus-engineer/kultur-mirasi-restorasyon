@@ -1,0 +1,15 @@
+{
+    "bolum": "train",
+    "kaynak_dosya": "SK-A-3399.jpg",
+    "kaynak_sha256": "6d385549ada546331f9003f4683674d7260afce3d54d1a7e5dd0739c875401d5",
+    "seed": 42,
+    "parca_boyutu": 256,
+    "x": 576,
+    "y": 708,
+    "gaussian_cekirdek": 9,
+    "gaussian_sigma": 3.0,
+    "hareket_uzunlugu": 15,
+    "hareket_acisi": 25.0,
+    "gurultu_sigma": 12.0,
+    "gurultu_seed": 43
+}

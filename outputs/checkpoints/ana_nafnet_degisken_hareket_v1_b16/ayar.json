@@ -1,0 +1,32 @@
+{
+  "deney": "ana_nafnet_degisken_hareket_v1_b16",
+  "surum": 1,
+  "sinif": "NAFNet",
+  "atlama_once": "sinifin_varsayilani",
+  "seed": 42,
+  "batch": 16,
+  "parca": 256,
+  "lr": 0.0003,
+  "optimizer": "Adam",
+  "max_epoch": 40,
+  "patience": 8,
+  "min_delta": 0.0001,
+  "secim": [
+    "L3",
+    "L9",
+    "L15"
+  ],
+  "ilk_agirlik": "rastgele",
+  "kayip": "0.7*MSE(ham)+0.3*(1-SSIM(clamp))",
+  "uzunluk": [
+    3,
+    15
+  ],
+  "aci": "[0,180)",
+  "imzalar": {
+    "train.csv": "d114bef746a3c6038cb28d67e8737bf79cf60b2aa1ab0312c88378aab8b992b8",
+    "validation.csv": "984146bc26b8dcc072db27a1fc5152b600426103af7152575a2102c9bf1706c7",
+    "degisken_hareket_v1_dogrulama_plani.csv": "38959a2c4f1cdb8a15ba39b13a66a5e4ca9dcbbff048c99dd8f4553b814849de"
+  },
+  "kirpmalar": "777b1094497c92fbe730843ab63dbf24b6264c330a6c0d9f51b8864bd3431221"
+}

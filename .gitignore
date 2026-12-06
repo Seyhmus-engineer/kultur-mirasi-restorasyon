@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Jupyter ve Colab
+.ipynb_checkpoints/
+
+# Ham ve işlenmiş veri setleri
+/data/raw/
+
+
+
+
+
+# Gizli bilgiler
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Sistem dosyalari
+.DS_Store
+Thumbs.db
+
+# Gecici dosyalar
+*.tmp
+*.log

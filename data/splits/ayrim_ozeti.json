@@ -1,0 +1,13 @@
+{
+    "seed": 42,
+    "uygun_gorsel_sayisi": 3954,
+    "bekletilen_gorsel_sayisi": 10,
+    "sha_grubu_sayisi": 3954,
+    "gruplama": "Kontrol raporundaki birebir dosya SHA-256 değerleri",
+    "uygun_liste_sha256": "c93044e017cb161e03b0e98ca64465203b9f4952959a3cd8fa2f59a224a0574e",
+    "bolum_sayilari": {
+        "train": 3163,
+        "validation": 395,
+        "test": 396
+    }
+}

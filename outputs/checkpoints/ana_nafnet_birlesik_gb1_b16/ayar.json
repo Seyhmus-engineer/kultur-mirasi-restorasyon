@@ -1,0 +1,41 @@
+{
+  "surum": "gb1",
+  "tur": "birlesik",
+  "seed": 42,
+  "batch": 16,
+  "val_batch": 16,
+  "parca": 256,
+  "lr": 0.0003,
+  "optimizer": "Adam",
+  "max_epoch": 40,
+  "patience": 8,
+  "min_delta": 0.0001,
+  "kayip": "0.7*MSE(ham)+0.3*(1-SSIM(clamp))",
+  "noise_aralik": [
+    0,
+    0.03
+  ],
+  "blur": "1/2 G(s=.5..3,k=2*ceil(3s)+1); 1/2 M(L=3..15,a=[0,180))",
+  "islem": "bulanıklaştır, sonra gürültü ekle",
+  "val_sigma": [
+    0.01,
+    0.02,
+    0.03
+  ],
+  "secim": [
+    "gaussian_s0.01",
+    "gaussian_s0.02",
+    "gaussian_s0.03",
+    "hareket_s0.01",
+    "hareket_s0.02",
+    "hareket_s0.03"
+  ],
+  "dosya_imzalari": {
+    "train.csv": "d114bef746a3c6038cb28d67e8737bf79cf60b2aa1ab0312c88378aab8b992b8",
+    "validation.csv": "984146bc26b8dcc072db27a1fc5152b600426103af7152575a2102c9bf1706c7"
+  },
+  "plan_sha256": "e7951dcb27affd0dc4f5941e6e62fadd8dd4fb33d804a9eb44229d33449c80fd",
+  "model": "nafnet",
+  "deney": "ana_nafnet_birlesik_gb1_b16",
+  "atlama_once": "sinifin_varsayilani"
+}

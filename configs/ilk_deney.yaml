@@ -1,0 +1,14 @@
+model: unet
+bozulma_turu: gaussian
+optimizer: adam
+
+seed: 42
+epoch_sayisi: 5
+batch_size: 4
+ogrenme_orani: 0.0001
+
+egitim_ornek_sayisi: 300
+dogrulama_ornek_sayisi: 50
+
+mse_agirligi: 0.7
+ssim_agirligi: 0.3

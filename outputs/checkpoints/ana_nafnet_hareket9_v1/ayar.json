@@ -1,0 +1,25 @@
+{
+  "deney": "ana_nafnet_hareket9_v1",
+  "model_sinifi": "NAFNet",
+  "atlama_once": "sinifin_varsayilani",
+  "seed": 42,
+  "batch": 4,
+  "lr": 0.0003,
+  "optimizer": "Adam",
+  "max_epoch": 40,
+  "patience": 8,
+  "min_delta": 0.0001,
+  "parca": 256,
+  "uzunluk_px": 9,
+  "yonler": [
+    "yatay",
+    "dikey"
+  ],
+  "egitim_yonu": "seedli_sira_epoch_ile_donusumlu",
+  "kayip": "0.7*MSE(ham) + 0.3*(1-SSIM(clamp))",
+  "ilk_agirlik": "rastgele",
+  "split_sha256": {
+    "train": "d114bef746a3c6038cb28d67e8737bf79cf60b2aa1ab0312c88378aab8b992b8",
+    "validation": "984146bc26b8dcc072db27a1fc5152b600426103af7152575a2102c9bf1706c7"
+  }
+}
